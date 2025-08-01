@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #gbox{
+            display:flex;
+            gap:30px;
+            margin:100px;
+        }
+        .box{
+            width:400px;
+            height:400px;
+            background-color:blue;
+        }
+        h1{
+            text-align: center;
+            font-size: 5rem;
+        }
+        @media(max-width:768px){
+            .box{
+                width:200px;
+                height:200px;
+                background-color: orange;
+            }
+            h1{
+                font-size: 3rem;
+                color:grey
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Hello World!!</h1>
+    <div id="gbox">
+    <div class="box"></div>
+    <div class="box"></div>
+    <div class="box"></div>
+     </div>
+</body>
+</html>
